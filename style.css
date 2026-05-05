@@ -1,0 +1,99 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f7fb;
+}
+
+/* Navbar */
+nav{
+    background:linear-gradient(90deg,#4f46e5,#7c3aed);
+    padding:18px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    font-size:16px;
+}
+
+/* Headings */
+h1{
+    text-align:center;
+    color:#222;
+    margin-top:30px;
+}
+
+/* Main container */
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+/* Forms */
+form{
+    width:50%;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,0,0,0.08);
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    box-sizing:border-box;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+/* Buttons */
+button{
+    background:#4f46e5;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Product cards */
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    margin:20px;
+    display:inline-block;
+    width:220px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#4f46e5;
+}
+
+/* Mobile responsive */
+@media(max-width:768px){
+
+    form{
+        width:90%;
+    }
+
+    .card{
+        width:90%;
+        display:block;
+        margin:auto;
+        margin-top:20px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+}
